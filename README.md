@@ -1,7 +1,8 @@
 # Ficha del Build con IA
 
 ## Equipo
-COMPLETAR: nombre del equipo (el mismo del formulario)
+
+CyberImmune-AI
 
 ## Integrantes
 Andrés Gerardo González Rosero — COMPLETAR: código del pasaporte del evento
